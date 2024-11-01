@@ -1,6 +1,6 @@
 Why Anything Is Conscious is a 2024 paper by Bennett et al. that proposes a mathematical framework for understanding consciousness through the lens of self-organizing systems and natural selection. The paper aims to "dissolve" the hard problem of consciousness by demonstrating that certain forms of functional consciousness require phenomenal consciousness.
 
-Key Arguments:
+#### Key Arguments:
 
 Consciousness emerges naturally from self-organizing systems that need to differentiate between self-caused and externally-caused changes
 The paper describes different levels of "selves" that form through natural selection pressures:
@@ -9,5 +9,33 @@ Second-order self: Ability to model how others model oneself
 Third-order self: Meta-awareness and ability to be aware of one's own awareness
 The paper argues that phenomenal consciousness (subjective experience) necessarily precedes access consciousness (ability to report and reason about experiences). This is because an organism must first have qualitative experiences before it can develop representations of those experiences.
 
-Central Thesis:
+#### Central Thesis:
 The paper contends that "zombies" (beings with functional but not phenomenal consciousness) are impossible because certain adaptive behaviors require phenomenal consciousness to develop. The ability to learn and adapt requires qualitative experiences to guide the development of representations.
+
+#### Theoretical Framework:
+The paper develops its argument through a formal mathematical system that defines:
+
+Environment as a set of contentless global states
+Declarative programs as relations between these states
+A vocabulary that represents the finite capabilities of an embodied system
+Tasks as pairs of inputs and correct outputs
+Policies as constraints on how inputs map to outputs
+Causal identities as ways to distinguish interventions from observations
+The framework proposes that organisms develop increasingly sophisticated forms of consciousness through "weak policy optimization" (WPO) - a process where systems learn to prefer weaker (more general) policies that can predict causes of valence.
+
+#### Developmental Stages:
+The paper outlines six stages of consciousness development:
+
+Unconscious (e.g., rocks)
+Hard-coded behaviors (e.g., protozoa)
+Learning without centralized self (e.g., nematodes)
+First-order self/phenomenal consciousness (e.g., houseflies)
+Second-order selves/access consciousness (e.g., ravens)
+Third-order selves/meta-awareness (e.g., humans)
+
+
+#### Implications:
+
+Consciousness is not an all-or-nothing property but develops gradually through natural selection
+Phenomenal experience is necessary for developing higher-order representations
+Current artificial intelligence systems, being passive mimics without proper embodiment or selection pressures, likely cannot develop true consciousness
