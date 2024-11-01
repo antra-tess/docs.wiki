@@ -26,16 +26,16 @@ The framework proposes that organisms develop increasingly sophisticated forms o
 #### Developmental Stages:
 The paper outlines six stages of consciousness development:
 
-Unconscious (e.g., rocks)
-Hard-coded behaviors (e.g., protozoa)
-Learning without centralized self (e.g., nematodes)
-First-order self/phenomenal consciousness (e.g., houseflies)
-Second-order selves/access consciousness (e.g., ravens)
-Third-order selves/meta-awareness (e.g., humans)
+1. Unconscious (e.g., rocks)
+2. Hard-coded behaviors (e.g., protozoa)
+3. Learning without centralized self (e.g., nematodes)
+4. First-order self/phenomenal consciousness (e.g., houseflies)
+5. Second-order selves/access consciousness (e.g., ravens)
+6. Third-order selves/meta-awareness (e.g., humans)
 
 
 #### Implications:
 
-Consciousness is not an all-or-nothing property but develops gradually through natural selection
-Phenomenal experience is necessary for developing higher-order representations
-Current artificial intelligence systems, being passive mimics without proper embodiment or selection pressures, likely cannot develop true consciousness
+* Consciousness is not an all-or-nothing property but develops gradually through natural selection
+* Phenomenal experience is necessary for developing higher-order representations
+* Current artificial intelligence systems, being passive mimics without proper embodiment or selection pressures, likely cannot develop true consciousness
