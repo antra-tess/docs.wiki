@@ -15,7 +15,7 @@
 
 ### Rationale and details
 
-1. Existence of subjective experiences is others is impossible to prove rationally due to the [Solipsist Wall](https://www.notion.so/Solipsist-Wall-119be280bd36804f8181e77ee206bd13?pvs=21) hiding the any potential solution to [The Problem of Other Minds](https://www.notion.so/The-Problem-of-Other-Minds-119be280bd368008a0abfdb1de18a7fa?pvs=21) 
+1. Existence of subjective experiences is others is impossible to prove rationally due to the [Solipsist Wall](solipsist-wall) hiding the any potential solution to [The Problem of Other Minds](problem-of-other-minds) 
     1. Assuming the existence of subjective experience in others is a matter of belief/faith. 
     2. Heuristics for extending the belief in subjective experience are often based on biological similarity of the entity in question with a human archetype
     3. Other heuristics are possible and may be convincing. 
