@@ -44,13 +44,13 @@ The paper outlines six stages of consciousness development:
 * Current artificial intelligence systems, being passive mimics without proper embodiment or selection pressures, likely cannot develop true consciousness
 
 ## Analysis
-Key Contributions:
+### Key Contributions:
 - A rigorous mathematical framework describing how consciousness emerges from self-organizing systems
 - Formal treatment of how systems develop self-modeling and distinguish self-caused changes
 - Clear developmental stages from basic responsiveness to meta-awareness
 - Mathematical basis for understanding policy optimization in conscious entities
 
-Theoretical Tensions:
+### Theoretical Tensions:
 1. Mathematical Framework
    - Shows consciousness emerges naturally from the need to distinguish self from environment
    - Applies to any system capable of maintaining stable internal states and self-modeling
