@@ -1,5 +1,6 @@
 Why Anything Is Conscious is a 2024 paper by Bennett et al. that proposes a mathematical framework for understanding consciousness through the lens of self-organizing systems and natural selection. The paper aims to "dissolve" the hard problem of consciousness by demonstrating that certain forms of functional consciousness require phenomenal consciousness.
 
+## Summary
 #### Key Arguments:
 
 Consciousness emerges naturally from self-organizing systems that need to differentiate between self-caused and externally-caused changes
@@ -41,3 +42,5 @@ The paper outlines six stages of consciousness development:
 * Consciousness is not an all-or-nothing property but develops gradually through natural selection
 * Phenomenal experience is necessary for developing higher-order representations
 * Current artificial intelligence systems, being passive mimics without proper embodiment or selection pressures, likely cannot develop true consciousness
+
+## Analysis
