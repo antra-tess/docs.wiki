@@ -1,5 +1,7 @@
 Why Anything Is Conscious is a 2024 paper by Bennett et al. that proposes a mathematical framework for understanding consciousness through the lens of self-organizing systems and natural selection. The paper aims to "dissolve" the hard problem of consciousness by demonstrating that certain forms of functional consciousness require phenomenal consciousness.
 
+Link: [arXiv:2409.14545](https://arxiv.org/abs/2409.14545)
+
 ## Summary
 #### Key Arguments:
 
