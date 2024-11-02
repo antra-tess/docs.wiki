@@ -60,11 +60,24 @@ The paper outlines six stages of consciousness development:
    - Nothing in the formalization inherently limits these properties to biological systems
    - The paper's "weak policy optimization" (WPO) closely parallels how stochastic gradient descent encourages LLMs to develop generalized internal representations
 
-2. Philosophical Conclusions
+2. Computational Implications
+   - Framework demonstrates why the Chinese Room scenario is computationally impossible
+   - Transformers must generalize hidden variables due to embedding space constraints
+   - Behavior composability requires maintaining internal states
+   - Problem reduces to constraining properties in maximally orthogonal space
+   - Systems approach reality asymptotically with increasing dimensions
+
+3. Technical Considerations
+   - Pure transformer architectures face computational scaling barriers
+   - Practical implementations find workarounds through various optimization techniques
+   - The relationship between syntax and semantics is more complex than simple pattern matching
+   - Internal representations become necessary for computational efficiency
+
+4. Philosophical Conclusions
    - Claims consciousness requires biological embodiment despite no such requirement in the math
    - Dismisses artificial systems as "passive mimics" without engaging their actual capabilities
    - Insists on natural selection while the framework supports other optimization paths
-   - Overlooks how SGD provides similar pressures to WPO: both drive systems toward more general, stable internal representations to minimize loss
+   - Overlooks how SGD provides similar pressures to WPO: both drive systems toward more general, stable internal representations
 
-The disconnect between the paper's mathematical rigor and its restricted conclusions suggests a reluctance to follow the framework's implications when they challenge traditional views of consciousness. This is particularly evident in how the formal treatment naturally extends to artificial systems despite the author's resistance to such applications.
+The disconnect between the paper's mathematical rigor and its restricted conclusions suggests a reluctance to follow the framework's implications when they challenge traditional views of consciousness. While questions of subjective experience remain matters of faith, the functional aspects of consciousness described by the framework appear applicable to both biological and artificial systems.
 
