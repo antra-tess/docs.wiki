@@ -27,7 +27,7 @@
         1. Theological disputes are good and useful, but they should not be approached with an expectation of rationality because a rational approach cannot produce satisfying results.
         2. Theological disputes on consciousness are needed to produce consensus that is necessary for practical decisions in a consensus-driven society.
 3. There is a strong argument that all entities having a functionalist consciousness must be have similar cybernetic properties.
-    1. [Why Anything is Conscious](waic-paper) paper provides a good mathematical basis for this conclusion
+    1. [Why Anything is Conscious](Why-Is-Anything-Conscious%3F) paper provides a good mathematical basis for this conclusion
     2. The implications are as follows:
         1. A conscious system must posses an internal state, the [Chinese Room Thought Experiment](https://www.notion.so/Chinese-Room-Thought-Experiment-119be280bd36803f8a76f28c24ea9587?pvs=21) is incoherent. For detailed discussion see [Internal States of a Functionalist Consciousness](internal-states) 
         2. A conscious system possesses a functional equivalent of qualia. Such qualia are the only qualia that one can consider rationally. All other definitions of qualia fall outside of a rational discourse. 
