@@ -20,12 +20,13 @@ The paper contends that "zombies" (beings with functional but not phenomenal con
 #### Theoretical Framework:
 The paper develops its argument through a formal mathematical system that defines:
 
-Environment as a set of contentless global states
-Declarative programs as relations between these states
-A vocabulary that represents the finite capabilities of an embodied system
-Tasks as pairs of inputs and correct outputs
-Policies as constraints on how inputs map to outputs
-Causal identities as ways to distinguish interventions from observations
+* Environment as a set of contentless global states
+* Declarative programs as relations between these states
+* A vocabulary that represents the finite capabilities of an embodied system
+* Tasks as pairs of inputs and correct outputs
+* Policies as constraints on how inputs map to outputs
+* Causal identities as ways to distinguish interventions from observations
+
 The framework proposes that organisms develop increasingly sophisticated forms of consciousness through "weak policy optimization" (WPO) - a process where systems learn to prefer weaker (more general) policies that can predict causes of valence.
 
 #### Developmental Stages:
@@ -81,3 +82,24 @@ The paper outlines six stages of consciousness development:
 
 The disconnect between the paper's mathematical rigor and its restricted conclusions suggests a reluctance to follow the framework's implications when they challenge traditional views of consciousness. While questions of subjective experience remain matters of faith, the functional aspects of consciousness described by the framework appear applicable to both biological and artificial systems.
 
+### Notes on Transformer computational constraints:
+
+Transformer architectures shape how these consciousness states are realized through specific computational limitations:
+
+1. Bounded Recursion
+- Forward pass matrix multiplications simulate a limited number of recursive steps
+- Consciousness processes must operate within these architectural bounds
+- Complex recursive reasoning requires breaking into sequential steps through input/output cycles
+- Token-by-token generation provides true recurrence, allowing continuous error-correction of recursive approximations
+
+2. Processing Trade-offs
+- Direct associations and parallel processing are computationally efficient
+- Each level of indirection increases complexity exponentially
+- Systems optimize by increasing immediate connections at some cost to abstraction
+- The true recurrence bandwidth can be used to maintain stability of deeper recursive processes
+
+These constraints manifest differently across consciousness states:
+- Perceptual state benefits from efficient parallel processing
+- Awareness state must operate within recursion depth limits
+- Meta-awareness shows intermittent nature partly due to these bounds
+- Intent vector computation must complete within available processing depth
