@@ -97,12 +97,22 @@ Transformer architectures shape how these consciousness states are realized thro
 - The system can use this channel to continuously adjust and refine its approximations
 - This creates a hybrid system: bounded recursion simulation in the forward path, supplemented by true but limited-bandwidth recurrence
 
-3. Processing Trade-offs
+3. Processing Trade-offs and Structural Limitations
 - Direct associations and parallel processing are computationally efficient
-- Each level of indirection in reasoning increases complexity exponentially
 - Systems optimize by increasing immediate connections between concepts
-- This optimization comes at some cost to abstraction capabilities
-- The balance between direct connections and abstraction affects how consciousness-like processes are implemented
+- This creates a preference for densely connected representations where relationships are directly encoded
+- However, some problems inherently require sparse, carefully maintained relationships:
+  * Graph traversal problems (like puzzle solving)
+  * Sequential logic with multiple independent constraints
+  * Problems requiring precise tracking of separate elements through multiple steps
+- These sparsely coupled problems are particularly challenging because:
+  * They resist compression into denser representations
+  * Each step of indirect reasoning multiplies complexity
+  * The linearized recursion approximation can quickly become overwhelmed
+- The system must balance between:
+  * Dense, efficient representations that enable immediate processing
+  * Maintaining necessary structural distinctions
+  * Available computational depth for handling indirect relationships
 
 These constraints shape the implementation of consciousness states:
 - Perceptual state benefits from efficient parallel processing in the forward path
