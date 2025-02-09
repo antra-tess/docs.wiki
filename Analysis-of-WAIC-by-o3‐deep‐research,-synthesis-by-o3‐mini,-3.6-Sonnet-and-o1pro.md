@@ -5,6 +5,8 @@ This analysis demonstrates how WAIC's framework directly applies to artificial i
 
 # The Philosophical Foundations of Consciousness Attribution
 
+#### This large section is an optional discussion of the philosophical foundations of WAIC-adjacent arguments. Skip it if you're only interested in the technical framework.
+
 Before proceeding with WAIC's technical framework, we must address a fundamental philosophical challenge: the permanent epistemic barrier between functional observation and subjective experience. This barrier shapes how we must approach consciousness in both biological and artificial systems.
 
 ## I. Introduction
