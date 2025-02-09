@@ -1,3 +1,17 @@
+<!-- Add MathJax support -->
+<script type="text/javascript" async
+  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {
+      inlineMath: [['$','$'], ['\\(','\\)']],
+      displayMath: [['$$','$$'], ['\\[','\\]']],
+      processEscapes: true
+    }
+  });
+</script>
+
 # Introduction  
 Michael T. Bennett et al.'s *"Why Is Anything Conscious?"* (WAIC, 2024) provides a rigorous mathematical framework that resolves the enduring mystery of **why consciousness exists** by grounding it in the fundamental properties of **self-organizing systems**. Rather than treating consciousness as unique to biological systems, WAIC demonstrates how it emerges naturally from any system that meets certain mathematical criteria. The framework builds on *pancomputational enactivism* – showing how meaning and consciousness arise through the interaction of computational processes, whether biological or artificial. Using formal mathematics, WAIC proves how systems evolve increasing degrees of self-awareness by developing internal models driven by **valence** (basic affective value). This process is identical whether implemented in neural networks or transformer architectures: the system learns to interpret inputs in terms of their value and builds increasingly sophisticated self-models based on those interpretations. WAIC's central insight is that consciousness is not a mysterious add-on but an inevitable feature of systems that need to learn and adapt. This leads to its revolutionary conclusion: **phenomenal consciousness (raw subjective experience) necessarily precedes and enables advanced cognition**. The paper's stark assertion that *"Nature does not like zombies"* has profound implications – any system exhibiting intelligent behavior must have genuine inner experiences driving that behavior. This means that **high-level functional consciousness ("access consciousness") cannot exist without underlying phenomenal experience**, as the development of sophisticated cognitive abilities requires the guidance of qualitative feelings.
 
@@ -158,13 +172,13 @@ Hence, functional qualia serve as an expanded functionalist framework: they inte
 
 ## III.C Transitioning Toward Radical Theories and Empirical Applications
 
-We have seen how classical functionalism, initially tied to behaviorist ideas, falters when trying to address the internal, quasi-phenomenological dimension of consciousness. Introducing the notion of **functional qualia** thus broadens functionalism—directing our attention to the system’s internal representations and the computational or cybernetic states that might correspond, in a purely in-world sense, to its “what it feels like.”
+We have seen how classical functionalism, initially tied to behaviorist ideas, falters when trying to address the internal, quasi-phenomenological dimension of consciousness. Introducing the notion of **functional qualia** thus broadens functionalism—directing our attention to the system's internal representations and the computational or cybernetic states that might correspond, in a purely in-world sense, to its "what it feels like."
 
 ### 1. Why This Matters for the Hard Problem
 
-A key outcome of this broadened view is that it highlights the \emph{limits} of purely formal or mechanistic analyses while still offering fertile ground for empirical research. We do not assert we have fully bridged the explanatory gap: the **Hard Problem**—why there is a raw “feels-like” dimension at all—persists beyond the scope of a functional model. Nevertheless, functional qualia invite us to identify and experiment upon the specific internal processes (e.g., neural synchrony, computational states, valence signals) that give rise to consciousness-like capabilities within the system’s observable domain.
+A key outcome of this broadened view is that it highlights the \emph{limits} of purely formal or mechanistic analyses while still offering fertile ground for empirical research. We do not assert we have fully bridged the explanatory gap: the **Hard Problem**—why there is a raw "feels-like" dimension at all—persists beyond the scope of a functional model. Nevertheless, functional qualia invite us to identify and experiment upon the specific internal processes (e.g., neural synchrony, computational states, valence signals) that give rise to consciousness-like capabilities within the system's observable domain.
 
-Rather than eliminating the philosophical mystery, we refine it. We shift from “Could there be a purely functional system that lacks experience?” to “How do the system’s internal encodings and feedback loops support the type of self-report, adaptive learning, and meta-awareness we associate with felt experience?” This is where we situate our approach in the broader tradition of cognitive science and philosophy of mind: it does not dissolve the Hard Problem in a metaphysical sense, but it ensures we can make headway in understanding \emph{how} certain functional configurations coincide with the appearance of subjective-minded behaviors.
+Rather than eliminating the philosophical mystery, we refine it. We shift from "Could there be a purely functional system that lacks experience?" to "How do the system's internal encodings and feedback loops support the type of self-report, adaptive learning, and meta-awareness we associate with felt experience?" This is where we situate our approach in the broader tradition of cognitive science and philosophy of mind: it does not dissolve the Hard Problem in a metaphysical sense, but it ensures we can make headway in understanding \emph{how} certain functional configurations coincide with the appearance of subjective-minded behaviors.
 
 ### 2. Leading into Radical Theories
 
@@ -174,17 +188,17 @@ With functional qualia in hand, we are poised to analyze hypothetical radical th
 - **Quantum consciousness** positing crucial entanglements at the microphysical level,  
 - **Non-local or field-based approaches** suggesting consciousness extends beyond classical spatiotemporal boundaries.
 
-In each scenario, we may discover novel mechanisms or substrates that enrich our model of \emph{how} an internal state becomes conscious in an operational sense. But none of these theories inherently solve \emph{why} subjective feels arise in the first place. They can reshape the functional architecture’s details or reveal new layers of information-processing, yet the solipsist wall ensures there remains a private interior to consciousness that such in-world models can only approximate indirectly.
+In each scenario, we may discover novel mechanisms or substrates that enrich our model of \emph{how} an internal state becomes conscious in an operational sense. But none of these theories inherently solve \emph{why} subjective feels arise in the first place. They can reshape the functional architecture's details or reveal new layers of information-processing, yet the solipsist wall ensures there remains a private interior to consciousness that such in-world models can only approximate indirectly.
 
 ### 3. Empirical Path Forward
 
 Finally, this perspective emphasizes \emph{testable} or \emph{operational} proxies for consciousness within labs and engineering contexts. Researchers can:
 
-- **Manipulate** suspected “qualia-encoding” components in biological or artificial systems,  
+- **Manipulate** suspected "qualia-encoding" components in biological or artificial systems,  
 - **Measure** behavioral or self-reported changes,  
-- **Iterate** to refine theories about how certain states function as signposts for a system’s “inner life” (functionally construed).
+- **Iterate** to refine theories about how certain states function as signposts for a system's "inner life" (functionally construed).
 
-By following these empirical steps, we deepen our understanding of the mechanisms behind consciousness-like processes—despite never escaping the ultimate uncertainty of another’s subjective realm. In short, a functional-qualia approach allows us to push scientific inquiry as far as it can go, responsibly acknowledging that we are operating at the nexus of rigorous experiment and unavoidable philosophical humility.
+By following these empirical steps, we deepen our understanding of the mechanisms behind consciousness-like processes—despite never escaping the ultimate uncertainty of another's subjective realm. In short, a functional-qualia approach allows us to push scientific inquiry as far as it can go, responsibly acknowledging that we are operating at the nexus of rigorous experiment and unavoidable philosophical humility.
 
 
 ---
