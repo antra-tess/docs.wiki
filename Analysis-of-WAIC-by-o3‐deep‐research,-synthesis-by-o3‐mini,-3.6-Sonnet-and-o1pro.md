@@ -256,10 +256,11 @@ Thus, $$\mathfrak{v}$$ acts as a finite "alphabet" of programs the organism can 
 ## Tasks, Policies, and Learning
 
 **Definition ($$\mathfrak{v}$$-Task)**
+
 A *$$\mathfrak{v}$$-task* $$\alpha$$ is a pair $$\langle I_\alpha, O_\alpha\rangle$$ with $$I_\alpha \subset L_{\mathfrak{v}}$$ (the *inputs*) and $$O_\alpha \subseteq E_{I_\alpha}$$ (the *correct outputs*), where 
 
 $$
-   E_{I_\alpha} = \bigcup_{i \in I_\alpha} \bigl\{y \in L_{\mathfrak{v}} : i \subseteq y\bigr\}
+   E_{I_\alpha} = \bigcup_{i \in I_\alpha} \{y \in L_{\mathfrak{v}} : i \subseteq y\}
 $$
 
 If $$i \in I_\alpha$$, then any $$y$$ with $$i \subseteq y$$ is a potential output, and $$O_\alpha$$ singles out which of these are "correct."
