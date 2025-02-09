@@ -246,7 +246,7 @@ We next introduce a notion of a *vocabulary* $$\mathfrak{v} \subseteq P$$, which
 Given a finite set $$\mathfrak{v} \subseteq P$$, we define $$L_{\mathfrak{v}}$$ to be the set of all *statements* (or *aspects*) that can be realized by any subset of $$\mathfrak{v}$$ whose intersection is nonempty. Formally,
 
 $$
-   L_\mathfrak{v} = \bigl\{l \subseteq \mathfrak{v} \mid \bigcap l \neq \emptyset \bigr\}
+   L_\mathfrak{v} = \{ l \subseteq \mathfrak{v} \mid \bigcap l \neq \emptyset \}
 $$
 
 If $$l \in L_\mathfrak{v}$$, we say $$l$$ is *true in state* $$\phi$$ if $$\phi \in \bigcap l$$.
