@@ -292,21 +292,19 @@ Intuitively, a *weaker* policy $$\pi$$ is less over-fitted to local details of $
 
 ## Valence, Preferences, and Organisms
 
-We model an *organism* $$\mathfrak{o}$$ by its (i) finite vocabulary $$\mathfrak{v_o}$$, (ii) a fitness-defining "main" task $$\mu_\mathfrak{o} = \langle I_{\mu_\mathfrak{o}}, O_{\mu_\mathfrak{o}} \rangle$$, (iii) known policies $$\mathfrak{p}_\mathfrak{o}$$ (either hardwired by natural selection or learned from experience), and (iv) a preference ordering $$<_\mathfrak{o}$$:
+We model an *organism* $$\mathfrak{o}$$ by its (i) finite vocabulary $$\mathfrak{v}_{\mathfrak{o}}$$, (ii) a fitness-defining "main" task $$\mu_{\mathfrak{o}} = \langle I_{\mu_{\mathfrak{o}}}, O_{\mu_{\mathfrak{o}}} \rangle$$, (iii) known policies $$\mathfrak{p}_{\mathfrak{o}}$$ (either hardwired by natural selection or learned from experience), and (iv) a preference ordering $$<_{\mathfrak{o}}$$:
 
 **Definition (Organism)**
 An *organism* $$\mathfrak{o}$$ is given by
 
-$$
-   \mathfrak{o} = \langle\mathfrak{v}_\mathfrak{o},\mu_\mathfrak{o},\mathfrak{p}_\mathfrak{o},<_\mathfrak{o}\rangle
-$$
+$$\mathfrak{o} = \langle\mathfrak{v}_{\mathfrak{o}},\mu_{\mathfrak{o}},\mathfrak{p}_{\mathfrak{o}},<_{\mathfrak{o}}\rangle$$
 
-where $$O_{\mu_\mathfrak{o}}$$ codes those outputs that sustain "fitness." The set $$\mathfrak{p}_\mathfrak{o}\subset L_{\mathfrak{v}_\mathfrak{o}}$$ includes (a) innate reflex policies from evolution, and (b) learned policies from the organism's past interactions. The preference $$<_\mathfrak{o}$$ orders tasks by *valence* or *desirability*.
+where $$O_{\mu_{\mathfrak{o}}}$$ codes those outputs that sustain "fitness." The set $$\mathfrak{p}_{\mathfrak{o}} \subset L_{\mathfrak{v}_{\mathfrak{o}}}$$ includes (a) innate reflex policies from evolution, and (b) learned policies from the organism's past interactions. The preference $$<_{\mathfrak{o}}$$ orders tasks by *valence* or *desirability*.
 
-Hence, the notion of "survival" or "homeostasis" is baked into the main task $$\mu_\mathfrak{o}$$, while the day-to-day (or moment-to-moment) local tasks are discovered or refined via WPO. This is what drives *interpretation*:
+Hence, the notion of "survival" or "homeostasis" is baked into the main task $$\mu_{\mathfrak{o}}$$, while the day-to-day (or moment-to-moment) local tasks are discovered or refined via WPO. This is what drives *interpretation*:
 
 **Definition (Interpretation)**
-Given an input $$i \in I_{\mu_\mathfrak{o}}$$, the organism $$\mathfrak{o}$$ identifies *which* $$\mathfrak{v}_\mathfrak{o}$$-tasks $$\alpha$$ in its policy set $$\mathfrak{p}_\mathfrak{o}$$ are consistent with $$i$$ (that is, $$i \in I_\alpha$$). If multiple such tasks apply, the organism uses $$<_\mathfrak{o}$$ to choose among them and thus picks a corresponding output $$o \in O_\alpha$$. We say $$i$$ *means something* to $$\mathfrak{o}$$ precisely when there is at least one consistent $$\alpha$$ from the organism's policy set.
+Given an input $$i \in I_{\mu_{\mathfrak{o}}}$$, the organism $$\mathfrak{o}$$ identifies which $$\mathfrak{v}_{\mathfrak{o}}$$-tasks $$\alpha$$ in its policy set $$\mathfrak{p}_{\mathfrak{o}}$$ are consistent with $$i$$ (that is, $$i \in I_{\alpha}$$). If multiple such tasks apply, the organism uses $$<_{\mathfrak{o}}$$ to choose among them and thus picks a corresponding output $$o \in O_{\alpha}$$. We say $$i$$ *means something* to $$\mathfrak{o}$$ precisely when there is at least one consistent $$\alpha$$ from the organism's policy set.
 
 Interpretation is thus the selection of which policy or *meaning* to impose on the current sensory inputs, guided by the agent's valence-laden preference order.
 
