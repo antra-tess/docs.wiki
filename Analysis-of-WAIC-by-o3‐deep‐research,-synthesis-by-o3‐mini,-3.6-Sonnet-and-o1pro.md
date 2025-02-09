@@ -327,7 +327,7 @@ The presence of a 1ST-order self means the organism distinguishes self-caused ev
 Organisms can also develop *higher-order selves* by modeling how other agents (or the environment itself) might model them in turn:
 
 **Definition (Higher-Order Selves)**
-For two organisms $$\mathfrak{a}$$ and $$\mathfrak{b}$$, a *second-order self* for $$\mathfrak{a}$$ might be $$c_\mathfrak{a}^{\mathfrak{b a}}$$, which is "$$\mathfrak{b}$$'s prediction of $$\mathfrak{a}$$'s self-identity." We inductively define:
+For two organisms $$\mathfrak{a}$$ and $$\mathfrak{b}$$, a *second-order self* for $$\mathfrak{a}$$ might be $$c_\mathfrak{a}^{\mathfrak{b a}}$$, which represents $$\mathfrak{b}$$ predicting $$\mathfrak{a}$$'s self-identity. We inductively define:
 
 $$
    \mathfrak{a}^2 = c_\mathfrak{a}^{\mathfrak{b a}},\quad 
