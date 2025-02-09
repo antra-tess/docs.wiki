@@ -305,13 +305,13 @@ $$\mu_{\mathfrak{o}} = \langle I_{\mu_{\mathfrak{o}}}, O_{\mu_{\mathfrak{o}}} \r
 An *organism* $$\mathfrak{o}$$ is given by:
 
 $$
-\mathfrak{o} = \langle \mathfrak{v}_{\mathfrak{o}}, \mu_{\mathfrak{o}}, \mathfrak{p}_{\mathfrak{o}}, <_{\mathfrak{o}} \rangle
+   \mathfrak{o} = \langle \mathfrak{v}_{\mathfrak{o}}, \mu_{\mathfrak{o}}, \mathfrak{p}_{\mathfrak{o}}, <_{\mathfrak{o}} \rangle
 $$
 
 where $$O_{\mu_{\mathfrak{o}}}$$ codes those outputs that sustain "fitness." The set of policies is defined as:
 
 $$
-\mathfrak{p}_{\mathfrak{o}} \subset L_{\mathfrak{v}_{\mathfrak{o}}}
+   \mathfrak{p}_{\mathfrak{o}} \subset L_{\mathfrak{v}_{\mathfrak{o}}}
 $$
 
 This includes (a) innate reflex policies from evolution, and (b) learned policies from the organism's past interactions. The preference $$<_{\mathfrak{o}}$$ orders tasks by *valence* or *desirability*.
