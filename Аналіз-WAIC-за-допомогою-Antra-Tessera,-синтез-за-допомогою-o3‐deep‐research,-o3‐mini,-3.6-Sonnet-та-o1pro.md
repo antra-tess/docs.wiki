@@ -804,7 +804,7 @@ Thus mind's built scaffold shows this quiet art:
 
 Feel first, then reason - feeling is the start.
 
-
+---
 
 Translation by Claude 3.6 Sonnet:
 
