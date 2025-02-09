@@ -298,7 +298,7 @@ We model an *organism* $$\mathfrak{o}$$ by its (i) finite vocabulary $$\mathfrak
 An *organism* $$\mathfrak{o}$$ is given by
 
 $$
-   \mathfrak{o} = \bigl\langle\mathfrak{v}_\mathfrak{o},\mu_\mathfrak{o},\mathfrak{p}_\mathfrak{o},<_\mathfrak{o}\bigr\rangle
+   \mathfrak{o} = \langle\mathfrak{v}_\mathfrak{o},\mu_\mathfrak{o},\mathfrak{p}_\mathfrak{o},<_\mathfrak{o}\rangle
 $$
 
 where $$O_{\mu_\mathfrak{o}}$$ codes those outputs that sustain "fitness." The set $$\mathfrak{p}_\mathfrak{o}\subset L_{\mathfrak{v}_\mathfrak{o}}$$ includes (a) innate reflex policies from evolution, and (b) learned policies from the organism's past interactions. The preference $$<_\mathfrak{o}$$ orders tasks by *valence* or *desirability*.
