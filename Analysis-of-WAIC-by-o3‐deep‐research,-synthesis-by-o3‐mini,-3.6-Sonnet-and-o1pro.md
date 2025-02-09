@@ -255,17 +255,17 @@ Thus, $$\mathfrak{v}$$ acts as a finite "alphabet" of programs the organism can 
 
 ## Tasks, Policies, and Learning
 
-**Definition ($$\mathfrak{v}$$-Task)**
+**Definition ($$v$$-Task)**
 
-A $$\mathfrak{v}$$-task $$\alpha$$ is a pair $$\langle I_\alpha, O_\alpha\rangle$$ with $$I_\alpha \subset L_{\mathfrak{v}}$$ (the *inputs*) and $$O_\alpha \subseteq E_{I_\alpha}$$ (the *correct outputs*), where 
+A $$v$$-task $$\alpha$$ is a pair $$\langle I_\alpha, O_\alpha\rangle$$ with $$I_\alpha \subset L_v$$ (the *inputs*) and $$O_\alpha \subseteq E_{I_\alpha}$$ (the *correct outputs*), where 
 
 $$
-   E_{I_\alpha} = \bigcup_{i \in I_\alpha} \{y \in L_{\mathfrak{v}} : i \subseteq y\}
+   E_{I_\alpha} = \bigcup_{i \in I_\alpha} \{y \in L_v : i \subseteq y\}
 $$
 
 If $$i \in I_\alpha$$, then any $$y$$ with $$i \subseteq y$$ is a potential output, and $$O_\alpha$$ singles out which of these are "correct."
 
-In effect, a $$\mathfrak{v}$$-task is a minimal formalization of "goal-oriented behavior" within the vocabulary $$\mathfrak{v}$$. Inputs in $$I_\alpha$$ capture the local contexts, while $$O_\alpha$$ are the (environment-embedded) completions that *satisfy* or *solve* the task.
+In effect, a $$v$$-task is a minimal formalization of "goal-oriented behavior" within the vocabulary $$v$$. Inputs in $$I_\alpha$$ capture the local contexts, while $$O_\alpha$$ are the (environment-embedded) completions that *satisfy* or *solve* the task.
 
 **Definition (Policies and Correctness)**
 A *policy* $$\pi \in L_{\mathfrak{v}}$$ is a statement that constrains how any input $$i$$ is completed. Namely, if $$i \subseteq \pi$$, then we must pick $$o \in E_{\pi} \cap E_i$$. 
@@ -280,7 +280,7 @@ That is, $$\pi$$ yields exactly the correct outputs $$O_\alpha$$ when faced with
 A policy can be thought of as a *functional constraint* bridging inputs to correct outputs. This is entirely *extensional*: if $$\pi$$ always narrows down the environment's possibilities to correct completions, it is a valid policy.
 
 **Definition (Learning and Weak Policy Optimization)**
-We say a policy $$\pi$$ *generalizes* from a smaller $$\mathfrak{v}$$-task $$\alpha$$ to a larger one $$\omega$$ if 
+We say a policy $$\pi$$ *generalizes* from a smaller $$v$$-task $$\alpha$$ to a larger one $$\omega$$ if 
 
 $$
    \pi \in \Pi_\alpha \quad\text{and}\quad \pi \in \Pi_\omega
@@ -292,35 +292,39 @@ Intuitively, a *weaker* policy $$\pi$$ is less over-fitted to local details of $
 
 ## Valence, Preferences, and Organisms
 
-We model an *organism* $$\mathfrak{o}$$ by its components:
-1. finite vocabulary $$\mathfrak{v}_{\mathfrak{o}}$$
+We model an *organism* $$o$$ by its components:
+1. finite vocabulary $$v_o$$
 2. fitness-defining "main" task
 
-$$\mu_{\mathfrak{o}} = \langle I_{\mu_{\mathfrak{o}}}, O_{\mu_{\mathfrak{o}}} \rangle$$
+$$\mu_o = \langle I_{\mu_o}, O_{\mu_o} \rangle$$
 
-3. known policies $$\mathfrak{p}_{\mathfrak{o}}$$ (either hardwired by natural selection or learned from experience)
-4. preference ordering $$<_{\mathfrak{o}}$$
+3. known policies $$p_o$$ (either hardwired by natural selection or learned from experience)
+4. preference ordering $$<_o$$
 
 **Definition (Organism)**
-An *organism* $$\mathfrak{o}$$ is given by:
+An *organism* $$o$$ is given by:
 
-$$\mathfrak{o} = \langle \mathfrak{v}_{\mathfrak{o}}, \mu_{\mathfrak{o}}, \mathfrak{p}_{\mathfrak{o}}, <_{\mathfrak{o}} \rangle$$
+$$
+   o = \langle v_o, \mu_o, p_o, <_o \rangle
+$$
 
-where $$O_{\mu_{\mathfrak{o}}}$$ codes those outputs that sustain "fitness." The set of policies is defined as:
+where $$O_{\mu_o}$$ codes those outputs that sustain "fitness." The set of policies is defined as:
 
-$$\mathfrak{p}_{\mathfrak{o}} \subset L_{\mathfrak{v}_{\mathfrak{o}}}$$
+$$
+   p_o \subset L_{v_o}
+$$
 
-This includes (a) innate reflex policies from evolution, and (b) learned policies from the organism's past interactions. The preference $$<_{\mathfrak{o}}$$ orders tasks by *valence* or *desirability*.
+This includes (a) innate reflex policies from evolution, and (b) learned policies from the organism's past interactions. The preference $$<_o$$ orders tasks by *valence* or *desirability*.
 
-Hence, the notion of "survival" or "homeostasis" is baked into the main task $$\mu_{\mathfrak{o}}$$, while the day-to-day (or moment-to-moment) local tasks are discovered or refined via WPO. This is what drives *interpretation*:
+Hence, the notion of "survival" or "homeostasis" is baked into the main task $$\mu_o$$, while the day-to-day (or moment-to-moment) local tasks are discovered or refined via WPO. This is what drives *interpretation*:
 
 **Definition (Interpretation)**
-Given an input $$i \in I_{\mu_{\mathfrak{o}}}$$, the organism $$\mathfrak{o}$$ identifies which $$\mathfrak{v}_{\mathfrak{o}}$$-tasks $$\alpha$$ in its policy set $$\mathfrak{p}_{\mathfrak{o}}$$ are consistent with $$i$$ (that is, $$i \in I_{\alpha}$$). 
+Given an input $$i \in I_{\mu_o}$$, the organism $$o$$ identifies which $$v_o$$-tasks $$\alpha$$ in its policy set $$p_o$$ are consistent with $$i$$ (that is, $$i \in I_{\alpha}$$). 
 
 For multiple consistent tasks:
-- The organism uses $$<_{\mathfrak{o}}$$ to choose among them
+- The organism uses $$<_o$$ to choose among them
 - Picks a corresponding output $$o \in O_{\alpha}$$
-- We say $$i$$ *means something* to $$\mathfrak{o}$$ precisely when there is at least one consistent $$\alpha$$ from the organism's policy set.
+- We say $$i$$ *means something* to $$o$$ precisely when there is at least one consistent $$\alpha$$ from the organism's policy set.
 
 Interpretation is thus the selection of which policy or *meaning* to impose on the current sensory inputs, guided by the agent's valence-laden preference order.
 
@@ -342,11 +346,11 @@ The presence of a 1ST-order self means the organism distinguishes self-caused ev
 Organisms can also develop *higher-order selves* by modeling how other agents (or the environment itself) might model them in turn:
 
 **Definition (Higher-Order Selves)**
-For two organisms $$\mathfrak{a}$$ and $$\mathfrak{b}$$, a *second-order self* for $$\mathfrak{a}$$ might be $$c_\mathfrak{a}^{\mathfrak{b a}}$$, which represents $$\mathfrak{b}$$ predicting $$\mathfrak{a}$$'s self-identity. We inductively define:
+For two organisms $$a$$ and $$b$$, a *second-order self* for $$a$$ might be $$c_a^{ba}$$, which represents $$b$$ predicting $$a$$'s self-identity. We inductively define:
 
 $$
-   \mathfrak{a}^2 = c_\mathfrak{a}^{\mathfrak{b a}},\quad 
-   \mathfrak{a}^3 = c_\mathfrak{a}^{\mathfrak{b a b a}},\dots
+   a^2 = c_a^{ba},\quad 
+   a^3 = c_a^{baba},\dots
 $$
 
 In general, an $$n$$th-order self is any chain of $$n$$ nested causal identities.
