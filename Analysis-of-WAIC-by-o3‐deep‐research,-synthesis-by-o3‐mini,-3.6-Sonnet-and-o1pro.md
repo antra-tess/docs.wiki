@@ -271,7 +271,7 @@ A *policy* $$\pi \in L_{\mathfrak{v}}$$ is a statement that constrains how any i
 The policy is *correct for task* $$\alpha$$ (i.e. $$\pi \in \Pi_\alpha$$) if
 
 $$
-   O_\alpha = \bigl(E_{I_\alpha}\cap E_\pi\bigr)
+   O_\alpha = (E_{I_\alpha} \cap E_\pi)
 $$
 
 That is, $$\pi$$ yields exactly the correct outputs $$O_\alpha$$ when faced with the inputs $$I_\alpha$$.
